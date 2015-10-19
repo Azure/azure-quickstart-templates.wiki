@@ -2,6 +2,8 @@ This is a repo that contains all the currently available Azure Resource Manager 
 
 # Contribution guide
 
+This project is an [open and meritocratic community](./Project-Governance). Anyone is encouraged to contribute. However all contributions must conform to a setoff guidelines to ensure consistency across templates.
+
 All templates must pass validation tests before being included. Below we provide some guidelines to help ensure your contributions are accepted. See the [starter template](https://github.com/Azure/azure-quickstart-templates/tree/master/100-starter-template-with-validation) for more information on passing validation.
 
 To make sure your template is added to Azure.com index, please follow these guidelines. Any templates that are out of compliance will be added to the **blacklist** and not be indexed on Azure.com
